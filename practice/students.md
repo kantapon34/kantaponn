@@ -15,3 +15,4 @@ Example:
 ## Class List
 
 - Example Student (600000001)
+- Kantapon Lailert(67991034)
